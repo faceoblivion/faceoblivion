@@ -2,7 +2,7 @@
 mw　　our　　<a href="https://github.com/piercingveil">closest duo</a>　　𖹭
 </p>
   <p align="center">
-<img width="246" height="230" alt="image" src="https://files.catbox.moe/0257sn.png" />
+<img width="335" height="230" alt="image" src="https://files.catbox.moe/3u9gxp.png" />
 </p>
 
 <p align="center">
